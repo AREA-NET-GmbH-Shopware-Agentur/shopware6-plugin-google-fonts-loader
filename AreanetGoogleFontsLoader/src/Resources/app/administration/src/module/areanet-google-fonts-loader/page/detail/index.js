@@ -62,6 +62,21 @@ Component.register('areanet-google-fonts-loader-detail', {
         fontCriteria() {
             return (new Criteria(1, 1)).addAssociation('salesChannels');
         },
+
+        fontTypeOptions() {
+            return [
+                {
+                    id: 1,
+                    value: 'googlefonts',
+                    label: this.$tc('areanet-google-fonts-loader.detail.selectGooglefonts'),
+                },
+                {
+                    id: 2,
+                    value: 'zip',
+                    label: this.$tc('areanet-google-fonts-loader.detail.selectZip'),
+                },
+            ];
+        },
     },
 
     methods: {

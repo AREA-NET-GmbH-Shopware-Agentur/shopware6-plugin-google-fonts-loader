@@ -1,0 +1,27 @@
+{
+  "base": "/bundles/areanetgooglefontsloader/administration/",
+  "entryPoints": {
+    "areanet-google-fonts-loader": {
+      "css": [
+        "/bundles/areanetgooglefontsloader/administration/assets/areanet-google-fonts-loader-hQKJ-u3S.css"
+      ],
+      "dynamic": [
+        "/bundles/areanetgooglefontsloader/administration/assets/index-BhzjLj1y.js"
+      ],
+      "js": [
+        "/bundles/areanetgooglefontsloader/administration/assets/areanet-google-fonts-loader-BkmcQ-GI.js"
+      ],
+      "legacy": false,
+      "preload": []
+    }
+  },
+  "legacy": false,
+  "metadatas": {},
+  "version": [
+    "7.1.0",
+    7,
+    1,
+    0
+  ],
+  "viteServer": null
+}
